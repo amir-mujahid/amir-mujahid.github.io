@@ -102,14 +102,14 @@ export default function SummaryPage() {
             <div key={view.name}>
               <h3 className="text-xl font-semibold tracking-[-0.02em] text-white">{view.name}</h3>
               <p className="mt-1 max-w-2xl text-[1.0625rem] leading-relaxed">{view.text}</p>
-              <ol className="mt-4 grid sm:grid-cols-5 gap-1.5">
+              <ol className="mt-4 grid md:grid-cols-5 gap-1.5">
                 {stages.map((stage) => {
                   const covered = view.covered.includes(stage);
                   return (
                     <li
                       key={stage}
                       data-covered={covered}
-                      className={`flex items-center sm:justify-center h-11 sm:h-20 px-4 sm:px-1 border border-white font-display font-semibold sm:text-sm lg:text-base ${
+                      className={`flex items-center md:justify-center h-11 md:h-20 px-4 md:px-1 border border-white font-display font-semibold md:text-sm xl:text-base ${
                         covered ? 'bg-white text-accent forced-colors:border-4' : 'border-dashed text-white'
                       }`}
                     >
@@ -120,7 +120,7 @@ export default function SummaryPage() {
                 })}
               </ol>
               {view.covered.length === stages.length && (
-                <p className="mt-1.5 flex items-center sm:justify-center min-h-14 px-4 py-2 border border-white font-medium">
+                <p className="mt-1.5 flex items-center md:justify-center min-h-14 px-4 py-2 border border-white font-medium">
                   Clear formats, quality checks, privacy and a record of changes at every stage
                 </p>
               )}
