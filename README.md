@@ -1,1 +1,0 @@
-# amir-mujahid.github.io
