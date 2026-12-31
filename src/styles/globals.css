@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-padding-top: 1.5rem;
+}
+
+body {
+  color: theme(colors.ink.800);
+  background-color: theme(colors.canvas);
+  font-family: theme(fontFamily.sans);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  text-align: start;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: theme(colors.ink.950);
+  font-family: theme(fontFamily.display);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p,
+li {
+  overflow-wrap: break-word;
+}
+
+.prose-text {
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 18rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid theme(colors.accent.DEFAULT);
+  outline-offset: 2px;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
